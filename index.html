@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat UI - Social Media</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Chat Container -->
+    <div class="max-w-4xl mx-auto mt-10 p-4 bg-white rounded-lg shadow-lg">
+
+        <!-- Chat Header -->
+        <div class="flex items-center justify-between mb-4 border-b pb-4">
+            <div class="flex items-center space-x-4">
+                <img src="https://www.w3schools.com/w3images/avatar2.png" alt="User Avatar" class="w-12 h-12 rounded-full">
+                <div class="text-lg font-semibold">Jane Doe</div>
+            </div>
+            <button class="bg-gray-200 p-2 rounded-full hover:bg-gray-300 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12h3m0 0h-3m3 0v3m-3-3V9m9 9V5a2 2 0 00-2-2H3a2 2 0 00-2 2v14a2 2 0 002 2h18a2 2 0 002-2z" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="space-y-4 h-80 overflow-y-auto mb-4">
+
+            <!-- Incoming Message -->
+            <div class="flex items-start space-x-4">
+                <img src="https://www.w3schools.com/w3images/avatar2.png" alt="User Avatar" class="w-10 h-10 rounded-full">
+                <div class="bg-gray-100 text-gray-800 rounded-lg p-3 max-w-xs">
+                    <p class="text-sm">Hey! How's your day going? 😊</p>
+                </div>
+            </div>
+
+            <!-- Outgoing Message -->
+            <div class="flex items-start justify-end space-x-4">
+                <div class="bg-indigo-600 text-white rounded-lg p-3 max-w-xs">
+                    <p class="text-sm">Hey Jane! It's been great, just a bit busy with work!</p>
+                </div>
+                <img src="https://www.w3schools.com/w3images/avatar1.png" alt="User Avatar" class="w-10 h-10 rounded-full">
+            </div>
+
+            <!-- Incoming Message -->
+            <div class="flex items-start space-x-4">
+                <img src="https://www.w3schools.com/w3images/avatar2.png" alt="User Avatar" class="w-10 h-10 rounded-full">
+                <div class="bg-gray-100 text-gray-800 rounded-lg p-3 max-w-xs">
+                    <p class="text-sm">Gotcha! What have you been working on?</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Message Input Box -->
+        <div class="flex items-center space-x-4 pt-4 border-t">
+            <input type="text" placeholder="Type a message..." class="flex-1 bg-gray-100 p-3 rounded-full text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <button class="bg-indigo-600 text-white p-3 rounded-full hover:bg-indigo-700
